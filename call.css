@@ -50,3 +50,16 @@ article{margin:50px auto}
 article h2,article h1{font-size:24px}
 footer{flex-direction:column;gap:10px}
 }
+.reserve{display:block;width:fit-content;margin-top:10px;font-size:15px;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+#booking{text-align:center;padding:40px 16px}
+#booking h2{font-size:clamp(20px,3vw,28px);margin:0}
+#booking h3{margin:18px 0 0;font-size:17px}
+#booking p{margin:6px auto;text-wrap:balance}
+.mail b{font-size:13px;letter-spacing:.12em;margin-right:10px}
+.mail a,article a[href^="mailto:"]{color:#23684e;text-decoration:underline;text-underline-offset:4px}
+.mail a{font-size:clamp(15px,4.5vw,20px);font-weight:bold}
+@media(max-width:760px){
+.reserve{margin-inline:auto}
+.mail b{display:block;margin:0}
+#booking{padding:32px 12px;font-size:15px}
+}
