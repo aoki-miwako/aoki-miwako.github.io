@@ -68,9 +68,18 @@
 <p>当店は，前項の規定に基づき利用停止等を行った場合，または利用停止等を行わない旨の決定をしたときは，遅滞なく，これをユーザーに通知します。</p>
 <p>前2項にかかわらず，利用停止等に多額の費用を有する場合その他利用停止等を行うことが困難な場合であって，ユーザーの権利利益を保護するために必要なこれに代わるべき措置をとれる場合は，この代替策を講じるものとします。</p>
 
-<h3>第9条（プライバシーポリシーの変更）</h3>
+<h3>アクセス解析について</h3><p>当サイトでは、サイト改善のため、同意された方に限りGoogle アナリティクスを利用します。Google LLCにCookie等の識別子、閲覧ページ、アクセス元、端末・ブラウザ情報等が送信されます。相談内容や予約メールの内容は解析対象とせず、Googleシグナルと広告のパーソナライズは無効にしています。</p><p>同意しなくてもサービスをご利用いただけます。ページ下部の「アクセス解析の設定」から同意を変更できます。詳細は<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによるデータの利用</a>をご覧ください。</p><h3>第9条（プライバシーポリシーの変更）</h3>
 <p>本ポリシーの内容は，法令その他本ポリシーに別段の定めのある事項を除いて，ユーザーに通知することなく，変更することができるものとします。</p>
 <p>当店が別途定める場合を除いて，変更後のプライバシーポリシーは，本ウェブサイトに掲載したときから効力を生じるものとします。</p>
 
     </article>
-    <p class="booking-link"><a href="index.html#booking">メールでのご予約方法を見る →</a></p></main><footer><a href="blog.html">ブログ</a><a href="policy.html">プライバシーポリシー</a><a href="tokutei.html">特定商取引法に基づく表記</a></footer></html>
+    <p class="booking-link"><a href="index.html#booking">メールでのご予約方法を見る →</a></p></main><footer><a href="blog.html">ブログ</a><a href="policy.html">プライバシーポリシー</a><a href="tokutei.html">特定商取引法に基づく表記</a></footer><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const id='G-EHP71TE65Q',key='aoki_analytics_consent';let started=false;
+function start(){if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:document.referrer?new URL(document.referrer).origin+'/':''});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);}
+const p=document.createElement('div');p.style.cssText='max-width:760px;margin:16px auto;padding:16px;background:#f0f4ed;color:#34483e;text-align:center;font-size:14px';p.innerHTML='サイト改善のため、同意いただいた場合にアクセス解析を利用します。<a href="policy.html">詳細</a><div><button type="button">同意する</button> <button type="button">同意しない</button></div>';
+let choice;try{choice=localStorage.getItem(key)}catch(e){}
+function save(v){try{localStorage.setItem(key,v)}catch(e){}p.hidden=true;if(v==='yes')start();else if(started){window['ga-disable-'+id]=true;for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(n==='_ga'||n.startsWith('_ga_')){document.cookie=n+'=; Max-Age=0; path=/';document.cookie=n+'=; Max-Age=0; path=/; domain='+location.hostname;}}location.reload();}}
+const b=p.querySelectorAll('button');b.forEach(x=>x.style.cssText='padding:8px 14px;margin:6px;background:white;color:#34483e;border:1px solid #83968a;border-radius:4px');b[0].onclick=()=>save('yes');b[1].onclick=()=>save('no');const f=document.querySelector('footer');f.before(p);const settings=document.createElement('button');settings.type='button';settings.textContent='アクセス解析の設定';settings.style.cssText='background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit';settings.onclick=()=>{p.hidden=false;p.scrollIntoView({block:'center'})};f.appendChild(settings);p.hidden=!!choice;if(choice==='yes')start();
+});
+</script></html>
