@@ -48,4 +48,13 @@
 <p>事業者の住所・電話番号など、記載を省略した事項は、ご請求に応じて遅滞なくメールでお知らせします。お申し込み前でも、<a href="mailto:aoki.counselingservice@gmail.com">aoki.counselingservice@gmail.com</a> までご請求いただけます。</p>
 
 </article>
-    <p class="booking-link"><a href="index.html#booking">メールでのご予約方法を見る →</a></p></main><footer><a href="blog.html">ブログ</a><a href="policy.html">プライバシーポリシー</a><a href="tokutei.html">特定商取引法に基づく表記</a></footer></html>
+    <p class="booking-link"><a href="index.html#booking">メールでのご予約方法を見る →</a></p></main><footer><a href="blog.html">ブログ</a><a href="policy.html">プライバシーポリシー</a><a href="tokutei.html">特定商取引法に基づく表記</a></footer><script>
+document.addEventListener('DOMContentLoaded',()=>{
+const id='G-EHP71TE65Q',key='aoki_analytics_consent';let started=false;
+function start(){if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname,page_referrer:document.referrer?new URL(document.referrer).origin+'/':''});const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);}
+const p=document.createElement('div');p.style.cssText='max-width:760px;margin:16px auto;padding:16px;background:#f0f4ed;color:#34483e;text-align:center;font-size:14px';p.innerHTML='サイト改善のため、同意いただいた場合にアクセス解析を利用します。<a href="policy.html">詳細</a><div><button type="button">同意する</button> <button type="button">同意しない</button></div>';
+let choice;try{choice=localStorage.getItem(key)}catch(e){}
+function save(v){try{localStorage.setItem(key,v)}catch(e){}p.hidden=true;if(v==='yes')start();else if(started){window['ga-disable-'+id]=true;for(const c of document.cookie.split(';')){const n=c.split('=')[0].trim();if(n==='_ga'||n.startsWith('_ga_')){document.cookie=n+'=; Max-Age=0; path=/';document.cookie=n+'=; Max-Age=0; path=/; domain='+location.hostname;}}location.reload();}}
+const b=p.querySelectorAll('button');b.forEach(x=>x.style.cssText='padding:8px 14px;margin:6px;background:white;color:#34483e;border:1px solid #83968a;border-radius:4px');b[0].onclick=()=>save('yes');b[1].onclick=()=>save('no');const f=document.querySelector('footer');f.before(p);const settings=document.createElement('button');settings.type='button';settings.textContent='アクセス解析の設定';settings.style.cssText='background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit';settings.onclick=()=>{p.hidden=false;p.scrollIntoView({block:'center'})};f.appendChild(settings);p.hidden=!!choice;if(choice==='yes')start();
+});
+</script></html>
